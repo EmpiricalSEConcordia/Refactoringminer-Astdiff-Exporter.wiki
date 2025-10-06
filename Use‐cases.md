@@ -1,7 +1,10 @@
-Welcome to the Refactoringminer-Astdiff-Exporter wiki!
 
 
-- Creating a diff-bot that monitors issues (or even PRs) and generates the AST Diff as an artifact/screenshot
+# Creating a diff-bot that monitors issues (or even PRs) and generates the AST Diff as an artifact/screenshot
+
+For instance, you can trigger it in your issue's discussion with the following comment: 
+@diff Alluxio/alluxio@9aeefcd MaxFree
+<img width="943" alt="Screenshot 2025-02-24 at 11 59 04 AM" src="https://github.com/user-attachments/assets/8db83014-bf68-47f6-90c5-7d7e63ff64b3" />
 
 Below is an example of a bot that listens for the `@diff` keyword in issue comments and generates the screenshot for the file. 
 
@@ -151,7 +154,3 @@ jobs:
             });
             console.log('Comment posted to the issue!');
 ```
-
-For instance, you can trigger it in your issue's discussion with the following comment: 
-@diff Alluxio/alluxio@9aeefcd MaxFree
-<img width="943" alt="Screenshot 2025-02-24 at 11 59 04 AM" src="https://github.com/user-attachments/assets/8db83014-bf68-47f6-90c5-7d7e63ff64b3" />
